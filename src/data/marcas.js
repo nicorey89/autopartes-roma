@@ -18,7 +18,7 @@ const marcas = [
   {
     id: 1,
     nombre: "Fiat",
-    imagen: "/imagenes/marcas/logo-fiat.png",
+    imagen: "/imagenes/marcas/fiat.png",
   },
 
   {
