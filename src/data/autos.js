@@ -1279,7 +1279,15 @@ const autos = [
     marca: "Peugeot",
     modelo: "207",
     nombre: "Peugeot 207",
-    imagen: "/imagenes/autos/peugeot/PEU207.jpg",
+    imagen: "/imagenes/autos/peugeot/207.jpg",
+  },
+  {
+    id: 168,
+    marcaId: 3,
+    marca: "Peugeot",
+    modelo: "106",
+    nombre: "Peugeot 106",
+    imagen: "/imagenes/autos/peugeot/106.png",
   },
 
   // ========================================
