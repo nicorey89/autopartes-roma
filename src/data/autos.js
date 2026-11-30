@@ -251,7 +251,7 @@ const autos = [
     marca: "Fiat",
     modelo: "Fiorino",
     nombre: "Fiat Fiorino F3 Fire",
-    imagen: "/imagenes/autos/fiat/fiorino-f3.png",
+    imagen: "/imagenes/autos/fiat/fiorino-f3-fire.png",
   },
   {
     id: 119,
@@ -355,7 +355,7 @@ const autos = [
     marca: "Fiat",
     modelo: "Palio",
     nombre: "Fiat Palio F2 Weekend",
-    imagen: "/imagenes/autos/fiat/palio-f2-wknd.png",
+    imagen: "/imagenes/autos/fiat/palio-f2-wkdn.png",
   },
   {
     id: 132,
@@ -379,7 +379,7 @@ const autos = [
     marca: "Fiat",
     modelo: "Palio",
     nombre: "Fiat Palio F3 Treeking",
-    imagen: "/imagenes/autos/fiat/palio-f3-trk.png",
+    imagen: "/imagenes/autos/fiat/palio-f3-trek.png",
   },
   {
     id: 135,
@@ -387,7 +387,7 @@ const autos = [
     marca: "Fiat",
     modelo: "Palio",
     nombre: "Fiat Palio F4 Adventure",
-    imagen: "/imagenes/autos/fiat/palios-f4-adv.png",
+    imagen: "/imagenes/autos/fiat/palio-f4-adv.png",
   },
   {
     id: 136,
@@ -395,7 +395,7 @@ const autos = [
     marca: "Fiat",
     modelo: "Palio",
     nombre: "Fiat Palio F4 Weekend",
-    imagen: "/imagenes/autos/fiat/palios-f4-wknd.png",
+    imagen: "/imagenes/autos/fiat/palio-f4-wknd.png",
   },
   {
     id: 137,
@@ -611,7 +611,7 @@ const autos = [
     marca: "Fiat",
     modelo: "Toro",
     nombre: "Fiat Toro",
-    imagen: "/imagenes/autos/fiat/toro.png",
+    imagen: "/imagenes/autos/fiat/toro-f1.png",
   },
   {
     id: 164,
